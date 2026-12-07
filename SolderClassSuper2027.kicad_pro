@@ -70,7 +70,20 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|110254045|100003350|3499a2e6-6b1c-414c-aea8-d147770ed269|6d5cf4f0-6cd1-462e-af3f-db9c29859cff",
+          ""
+        ],
+        [
+          "clearance|110640982|100338064|6d5cf4f0-6cd1-462e-af3f-db9c29859cff|bd07ef5c-364b-457b-8c5a-20b356a2f067",
+          "don't care"
+        ],
+        [
+          "starved_thermal|165628947|104742407|a42fccd4-46e4-45cf-b184-7d9c664c5b74|ad7edc7c-3658-4f02-9929-ba85f53050bb|F.Cu",
+          "don't care"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -653,7 +666,7 @@
         "uuid": "3453842b-176f-4191-a92b-28288783d4fb"
       }
     ],
-    "used_designators": "SW1,R1-12,C1-8,#PWR1,D1-10,S1-2,BZ1,BT1,U1-6",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
