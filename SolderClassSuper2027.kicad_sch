@@ -4269,6 +4269,10 @@
 		(uuid "9a6d87cf-3c25-427d-9f60-2fe3c2a339cd")
 	)
 	(no_connect
+		(at 29.21 39.37)
+		(uuid "b66c02be-e671-40fd-b37b-c387163a96c3")
+	)
+	(no_connect
 		(at 102.87 27.94)
 		(uuid "db673d46-8f01-48f2-8418-8101f36da846")
 	)
@@ -6883,7 +6887,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric_Pad0.64x0.40mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 16.2052 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -8196,7 +8200,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "551e5173-1406-4fef-bcf1-602490420167")
 		(property "Reference" "D1"
 			(at 208.788 35.56 0)
@@ -8619,7 +8623,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6ffb26ac-6f06-4b8d-8ed4-e3d2eb1859ce")
 		(property "Reference" "R1"
@@ -8701,7 +8705,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "82cd2a73-da20-47a4-bcaf-8ed14ad5ef42")
 		(property "Reference" "U1"
@@ -8799,7 +8803,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "84317bfb-49ce-4848-bca9-800243fcfdff")
 		(property "Reference" "R5"
@@ -8824,7 +8828,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 210.312 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -9236,7 +9240,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "a2349c2d-3131-4a03-af38-d57aa83ce439")
 		(property "Reference" "BZ1"
 			(at 265.43 140.9701 0)
@@ -10218,7 +10222,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c33d4a90-bb5f-4961-b018-da3ce3b20f55")
 		(property "Reference" "C4"
@@ -10473,7 +10477,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "ecd73b76-ee57-458f-b96f-f817c4a54548")
 		(property "Reference" "S2"
@@ -11053,7 +11057,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D10.5mm_W5.0mm_P10.00mm"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 91.1352 53.34 0)
 			(hide yes)
 			(show_name no)
